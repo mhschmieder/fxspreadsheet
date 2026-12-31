@@ -30,7 +30,6 @@
  */
 package com.mhschmieder.fxspreadsheet.control;
 
-import org.apache.commons.math3.util.FastMath;
 import org.controlsfx.control.spreadsheet.Grid;
 import org.controlsfx.control.spreadsheet.SpreadsheetCell;
 import org.controlsfx.control.spreadsheet.SpreadsheetColumn;
@@ -458,7 +457,7 @@ public abstract class XSpreadsheetView extends SpreadsheetView {
         final int lastRowIndex = getLastRowIndex();
         final int autoselectRowIndex = ( selectedRowIndex < 0 )
                                        ? lastRowIndex
-                                       : FastMath.min( selectedRowIndex,
+                                       : StrictMath.min( selectedRowIndex,
                                                        lastRowIndex );
         if ( autoselectRowIndex >= 0 ) {
             final SpreadsheetViewSelectionModel selectionModel
