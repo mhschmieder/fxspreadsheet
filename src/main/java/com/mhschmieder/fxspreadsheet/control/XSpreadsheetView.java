@@ -90,7 +90,7 @@ public abstract class XSpreadsheetView extends SpreadsheetView {
         // Cache the number formats so that we don't have to get information
         // about locale, language, etc. from the OS each time we format a
         // number.
-        _uniquefierNumberFormat = NumberFormat.getNumberInstance( locale );
+        _uniquefierNumberFormat = NumberFormat.getNumberInstance();
 
         // Try to use our custom CSS to style the table headers the way we do in
         // TableView (that is, with bold italic font and an off-blue background
